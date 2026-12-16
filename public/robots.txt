@@ -1,3 +1,7 @@
+# LinkedIn may read the site so it can show a link preview.
+User-agent: LinkedInBot
+Allow: /
+
 # Not ready to be indexed yet. Flip together with NOINDEX in src/layouts/Base.astro.
 User-agent: *
 Disallow: /
